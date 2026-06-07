@@ -72,6 +72,21 @@ Code review focused on security, performance, Next.js best practices
 
 ---
 
+## 🔔 Hooks (อัตโนมัติ)
+
+### ⚠️ Token Alert — `token-alert.py`
+**Event:** `Stop` (หลังทุก response)
+แจ้งเตือนเมื่อ context ≥ 60% 🟡 หรือ ≥ 85% 🔴 — log ที่ `.claude/hooks/token_usage.log`
+
+### 📋 Session Logger — `session-logger.py`
+**Event:** `PostToolUse` — บันทึก tool calls (ยกเว้น Read/Grep/Glob) ไว้ที่ `.claude/logs/session_YYYY-MM-DD.log`
+
+### 🛡️ Pre-Bash Safety — `pre-bash-safety.py`
+**Event:** `PreToolUse` (Bash/PowerShell) — บล็อก destructive commands:
+`rm -rf`, `git push --force`, `DROP TABLE`, `supabase db reset`, etc.
+
+---
+
 ## 🗄️ Supabase Config
 
 - **Project:** ai-new-claude
