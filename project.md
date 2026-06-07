@@ -22,8 +22,8 @@
 | Service | Status | Details |
 |---------|--------|---------|
 | Supabase | ✅ Active | swdjqojbpmgnxwgwveig, Singapore |
-| GitHub | ⏳ Pending | Ready to push |
-| Vercel | ⏳ Pending | Connect after GitHub push |
+| GitHub | ✅ Live | https://github.com/aey252618-maker/ai-new-claude |
+| Vercel | ⏳ Pending | Import from GitHub → vercel.com/new |
 | Domain | ⏳ TBD | Via Vercel |
 
 ## Architecture

@@ -13,7 +13,7 @@
 - [x] สร้าง Next.js project (TypeScript + Tailwind + App Router)
 - [x] สร้าง Supabase project (swdjqojbpmgnxwgwveig)
 - [x] ตั้งค่า .env.local
-- [ ] Push to GitHub
+- [x] Push to GitHub — https://github.com/aey252618-maker/ai-new-claude
 - [ ] Connect Vercel
 
 ### Auth
